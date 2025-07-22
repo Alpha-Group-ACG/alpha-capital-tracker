@@ -1,0 +1,22 @@
+# Core dependencies
+psycopg2-binary>=2.9.0
+redis>=4.0.0
+requests>=2.28.0
+python-dotenv>=0.19.0
+pandas>=1.5.0
+pymongo>=4.0.0
+
+# Performance monitoring
+psutil>=5.9.0
+
+# Date/time handling
+pytz>=2022.1
+
+# Async support (for future enhancements)
+aiohttp>=3.8.0
+asyncio-throttle>=1.0.0
+
+# Development and testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0 
+prometheus_client>=0.16.0 
